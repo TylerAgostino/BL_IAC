@@ -1,0 +1,17 @@
+# Terraform state — may contain sensitive resource IDs and secrets
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Crash log
+crash.log
+crash.*.log
+
+# Secrets and real variable files — keep the .example file, ignore everything else
+terraform.tfvars
+*.auto.tfvars
+secrets.tfvars

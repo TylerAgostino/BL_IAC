@@ -1,0 +1,31 @@
+# -----------------------------------------------------------------------------
+# Season category
+# -----------------------------------------------------------------------------
+
+resource "discord_channel_permission" "category_deny_everyone" {
+  channel_id   = discord_category_channel.season.id
+  type         = "role"
+  overwrite_id = var.guild_id
+  deny         = local.view_channel
+  depends_on   = [discord_channel_permission.category_allow_bot,  discord_text_channel.registration, discord_forum_channel.info, module.teams, module.team_owners]
+}
+
+resource "discord_channel_permission" "category_allow_bot" {
+  count = var.bot_user_id != "" ? 1 : 0
+
+  channel_id   = discord_category_channel.season.id
+  type         = "user"
+  overwrite_id = var.bot_user_id
+  allow        = local.allow_read_write
+  depends_on = [ discord_text_channel.registration, discord_forum_channel.info, module.teams, module.team_owners]
+}
+
+resource "discord_channel_permission" "category_allow_drivers" {
+  count = var.bot_user_id != "" ? 1 : 0
+
+  channel_id   = discord_category_channel.season.id
+  type         = "role"
+  overwrite_id = discord_role.season_drivers.id
+  allow        = local.allow_read_write
+  depends_on = [ discord_text_channel.registration, discord_forum_channel.info, module.teams, module.team_owners]
+}
