@@ -7,6 +7,9 @@
 .terraform/
 .terraform.lock.hcl
 
+# Terraform Vars
+*.tfvars
+
 # Crash log
 crash.log
 crash.*.log
