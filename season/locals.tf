@@ -5,6 +5,8 @@ locals {
   send_messages        = 2048   # 1 << 11
   read_message_history = 65536  # 1 << 16
   allow_read_write     = 68608  # VIEW_CHANNEL | SEND_MESSAGES | READ_MESSAGE_HISTORY
+  send_in_threads      = 274877906944
+  react                 = 64
 
   # ── Season-scoped shorthand ────────────────────────────────────────────────
   season_prefix = "s${var.season_num}"

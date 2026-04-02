@@ -25,9 +25,9 @@ module "season-15" {
     { name = "Monstars",  emoji = "👾", color_hex = "#a84300" },
     { name = "Snack Attack",     emoji = "🍟", color_hex = "#a84300" },
     { name = "Party Animals",  emoji = "🦓", color_hex = "#a84300" },
-    { name = "Team Five",     emoji = "5️⃣", color_hex = "#a84300" },
+    { name = "Flying Donut",     emoji = "🍩", color_hex = "#a84300" },
     { name = "Cereal Team Six",  emoji = "🥣", color_hex = "#a84300" },
-    { name = "Team Seven",  emoji = "7️⃣", color_hex = "#a84300" },
+    { name = "Babs and the Cocks",  emoji = "🐓", color_hex = "#a84300" },
   ]
   bot_user_id  = var.bot_user_id
   drivers_role_position = 44
