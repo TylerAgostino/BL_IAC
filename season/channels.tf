@@ -5,7 +5,7 @@
 resource "discord_category_channel" "season" {
   name      = "Season ${var.season_num}"
   server_id = var.guild_id
-  position  = 2
+  position  = var.category_position
 }
 
 # ── #registration ──────────────────────────────────────────────────────────────
@@ -17,6 +17,7 @@ resource "discord_text_channel" "registration" {
   server_id = var.guild_id
   category  = discord_category_channel.season.id
   position  = 1
+  sync_perms_with_category = false
 }
 
 # ── Forum info channel ─────────────────────────────────────────────────────────
@@ -30,4 +31,5 @@ resource "discord_forum_channel" "info" {
   server_id = var.guild_id
   category  = discord_category_channel.season.id
   position  = 3
+  sync_perms_with_category = false
 }

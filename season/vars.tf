@@ -27,3 +27,33 @@ variable "bot_user_id" {
   type        = string
   default     = ""
 }
+
+variable "season_role_color_hex" {
+  description = "Hex color code for the season-wide roles (e.g. Drivers, Team Owners)."
+  type        = string
+  default     = "#3498db"
+}
+
+variable "category_position" {
+  description = "Position index for the season category. Lower numbers are higher up in the channel list. Default is 4 (below Announcements, Rules, and General)."
+  type        = number
+  default     = 4
+}
+
+variable "drivers_role_position" {
+  description = "Position index for the Season N Drivers role. Lower numbers are higher up in the role list. Default is 1 (below @everyone)."
+  type        = number
+  default     = 1
+}
+
+variable "team_owners_role_position" {
+  description = "Position index for the Season N Team Owners role. Lower numbers are higher up in the role list. Default is 2 (below Drivers role)."
+  type        = number
+  default     = 2
+}
+
+variable "teams_role_start_position" {
+  description = "Starting position index for the Season N Team 1, Team 2, etc. roles. Each team role is assigned a consecutive position starting from this index. Default is 3 (below Drivers and Team Owners roles)."
+  type        = number
+  default     = 3
+}

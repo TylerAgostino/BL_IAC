@@ -21,12 +21,16 @@ module "season-15" {
   guild_id    = var.guild_id
   season_num   = "15"
   teams        = [
-    { name = "Team 1",  emoji = "1️⃣", color_hex = "#3498db" },
-    { name = "Team Two",  emoji = "2️⃣", color_hex = "#3498db" },
-    { name = "Team Three",     emoji = "3️⃣", color_hex = "#3498db" },
-    { name = "Team Team",  emoji = "4️⃣", color_hex = "#3498db" },
-    { name = "Team Team Team",     emoji = "5️⃣", color_hex = "#3498db" },
-    { name = "Team Six",  emoji = "6️⃣", color_hex = "#3498db" },
+    { name = "Hail Satin",  emoji = "😡", color_hex = "#a84300" },
+    { name = "Monstars",  emoji = "👾", color_hex = "#a84300" },
+    { name = "Snack Attack",     emoji = "🍟", color_hex = "#a84300" },
+    { name = "Party Animals",  emoji = "🦓", color_hex = "#a84300" },
+    { name = "Team Five",     emoji = "5️⃣", color_hex = "#a84300" },
+    { name = "Cereal Team Six",  emoji = "🥣", color_hex = "#a84300" },
+    { name = "Team Seven",  emoji = "7️⃣", color_hex = "#a84300" },
   ]
   bot_user_id  = var.bot_user_id
+  drivers_role_position = 44
+  team_owners_role_position = 43
+  teams_role_start_position = 1
 }

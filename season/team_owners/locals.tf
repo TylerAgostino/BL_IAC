@@ -9,4 +9,5 @@ locals {
 
   # ── Season-scoped shorthand ────────────────────────────────────────────────
   season_prefix = "s${var.season_num}"
+  color = parseint(trimprefix(coalesce(var.color_hex, "#000000"), "#"), 16)
 }

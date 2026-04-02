@@ -29,3 +29,15 @@ variable "bot_user_id" {
   type        = string
   default     = ""
 }
+
+variable "color_hex" {
+  description = "Hex code for the team role color (e.g. 'ff0000' for red)."
+  type        = string
+  default = "#f1c40f"
+}
+
+variable "role_position" {
+  description = "Position index for the Season N Team Owners role. Lower numbers are higher up in the role list. Default is 2 (below Drivers role)."
+  type        = number
+  default     = 2
+}

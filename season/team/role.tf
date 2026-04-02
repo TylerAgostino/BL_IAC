@@ -3,4 +3,6 @@ resource "discord_role" "team" {
   name        = var.name
   mentionable = true
   color       = local.team_color
+  position    = var.role_position
+  permissions = 2222085186637377
 }
