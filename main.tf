@@ -27,7 +27,7 @@ module "season-15" {
     { name = "Party Animals",  emoji = "🦓", color_hex = "#a84300" },
     { name = "Flying Donut",     emoji = "🍩", color_hex = "#a84300" },
     { name = "Cereal Team Six",  emoji = "🥣", color_hex = "#a84300" },
-    { name = "Babs and the Cocks",  emoji = "🐓", color_hex = "#a84300" },
+    { name = "Babs Burger Boys",  emoji = "🍔", color_hex = "#a84300" },
   ]
   bot_user_id  = var.bot_user_id
   drivers_role_position = 44
