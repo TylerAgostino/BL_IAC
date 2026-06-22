@@ -41,3 +41,9 @@ variable "role_position" {
   type        = number
   default     = 2
 }
+
+variable "archived" {
+  description = "Indicates whether the season is archived."
+  type        = bool
+  default     = false
+}

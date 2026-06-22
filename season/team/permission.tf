@@ -7,9 +7,10 @@ resource "discord_channel_permission" "team_deny_everyone" {
 }
 
 resource "discord_channel_permission" "team_allow_role" {
+  count = var.archived ? 0 : 1
   channel_id   = discord_text_channel.team.id
   type         = "role"
-  overwrite_id = discord_role.team.id
+  overwrite_id = discord_role.team[0].id
   allow        = local.allow_read_write
 }
 

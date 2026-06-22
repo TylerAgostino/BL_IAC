@@ -1,4 +1,5 @@
 resource "discord_role" "team_owners" {
+  count = var.archived ? 0 : 1
   server_id   = var.guild_id
   name        = "Season ${var.season_num} Team Owners"
   mentionable = true

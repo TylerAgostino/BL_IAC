@@ -8,7 +8,8 @@ terraform {
     }
   }
   backend "local" {
-    path = "terraform.tfstate"
+    # path = "terraform.tfstate"
+    path = "beer.tfstate"
   }
 }
 
@@ -30,7 +31,28 @@ module "season-15" {
     { name = "Babs Burger Boys",  emoji = "🍔", color_hex = "#a84300" },
   ]
   bot_user_id  = var.bot_user_id
-  drivers_role_position = 44
-  team_owners_role_position = 43
-  teams_role_start_position = 1
+  drivers_role_position = 40
+  team_owners_role_position = 39
+  teams_role_start_position = 6
+  archived = true
+}
+
+
+module "season-16" {
+  source = "./season"
+  guild_id    = var.guild_id
+  season_num   = "16"
+  teams        = [
+    { name = "Team 1",  emoji = "1️⃣", color_hex = "#a84300" },
+    { name = "Team 2",  emoji = "2️⃣", color_hex = "#a84300" },
+    { name = "Team 3",  emoji = "3️⃣", color_hex = "#a84300" },
+    { name = "Team 4",  emoji = "4️⃣", color_hex = "#a84300" },
+    { name = "Team 5",  emoji = "5️⃣", color_hex = "#a84300" },
+    { name = "Team 6",  emoji = "6️⃣", color_hex = "#a84300" },
+    { name = "Team 7",  emoji = "7️⃣", color_hex = "#a84300" },
+  ]
+  bot_user_id  = var.bot_user_id
+  drivers_role_position = 40
+  team_owners_role_position = 39
+  teams_role_start_position = 6
 }

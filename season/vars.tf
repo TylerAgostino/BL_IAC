@@ -57,3 +57,29 @@ variable "teams_role_start_position" {
   type        = number
   default     = 3
 }
+
+variable "teams_channel_start_position" {
+  type = number
+  default = 23
+}
+
+variable "info_position" {
+  type = number
+  default = 18
+}
+
+variable "registration_position" {
+  type = number
+  default = 11
+}
+
+variable "archived" {
+  description = "Indicates whether the season is archived."
+  type        = bool
+  default     = false
+}
+
+variable "team_owners_position"{
+  type = number
+  default = 22
+}

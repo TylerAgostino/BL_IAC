@@ -2,6 +2,7 @@
 # Granted to participants via the #registration workflow after sign-up.
 
 resource "discord_role" "season_drivers" {
+  count      = var.archived ? 0 : 1
   server_id   = var.guild_id
   name        = "Season ${var.season_num} Drivers"
   mentionable = true
