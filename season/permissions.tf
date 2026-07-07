@@ -25,7 +25,7 @@ resource "discord_channel_permission" "info_deny_drivers_post" {
   channel_id   = discord_forum_channel.info.id
   type         = "role"
   overwrite_id = discord_role.season_drivers[0].id
-  allow        = 1049600
+  allow        = 1115136
   deny         = 274878203968
   depends_on   = [discord_channel_permission.category_allow_bot,discord_forum_channel.info, module.teams, module.team_owners]
 }
