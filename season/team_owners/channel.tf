@@ -8,5 +8,5 @@ resource "discord_text_channel" "team_owners" {
   server_id                = var.guild_id
   category                 = var.category_id
   position                 = var.position
-  sync_perms_with_category = false
+  sync_perms_with_category = var.archived ? true : false
 }
